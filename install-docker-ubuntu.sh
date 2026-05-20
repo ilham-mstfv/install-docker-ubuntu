@@ -31,4 +31,4 @@ sudo apt update -y
 sudo apt install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin -y
 
 # Start Docker daemon service
-sudo systemctl start docker
+sudo systemctl enable --now docker
