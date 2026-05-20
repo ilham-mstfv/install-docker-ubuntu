@@ -4,6 +4,10 @@
 ### https://docs.docker.com/engine/install/ubuntu/ ###
 
 
+# Fix system time
+sudo timedatectl set-ntp true
+sudo hwclock --hctosys
+
 # Add Docker's official GPG key:
 sudo apt update
 sudo apt install ca-certificates curl
