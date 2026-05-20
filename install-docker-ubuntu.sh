@@ -32,3 +32,8 @@ sudo apt install docker-ce docker-ce-cli containerd.io docker-buildx-plugin dock
 
 # Start Docker daemon service
 sudo systemctl enable --now docker
+
+# Create Docker group, add user
+# Note: Log out required
+sudo groupadd docker
+sudo usermod -aG docker $USER

@@ -14,6 +14,7 @@ Based on the official Docker documentation:
 - Adds Docker APT repository
 - Installs Docker Engine and related plugins
 - Enables and starts the Docker service
+- Adds user to docker group (for rootless usage)
 
 ## Requirements
 
